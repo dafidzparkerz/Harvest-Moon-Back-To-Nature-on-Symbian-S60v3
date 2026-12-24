@@ -1,0 +1,5 @@
+#include <appinfo.rh>
+#include <hmbtn.rsg>
+UID2 KUidAppRegistrationResourceFile
+UID3 0xE0A7B013
+RESOURCE APP_REGISTRATION_INFO { app_file = "hmbtn"; localisable_resource_file = "\\resource\\apps\\hmbtn"; localisable_resource_id = R_HMBTN_INFO; }

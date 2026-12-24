@@ -1,0 +1,4 @@
+#!/bin/bash
+# hm: runs the test program with small process numbers of its own (Android's 32 bit C library refuses to start with one above 65535)
+P="$(dirname "$(readlink -f "$0")")/../build/hmpc"
+if [ $$ -lt 60000 ]; then exec "$P" "$@"; else exec unshare -r -p -f --kill-child "$P" "$@"; fi
